@@ -1,0 +1,10 @@
+{
+  "name": "Peppa's English Talk",
+  "description": "Interactive English speaking practice with Peppa Pig featuring microphone voice input, daily routine questions, and celebratory fireworks.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
